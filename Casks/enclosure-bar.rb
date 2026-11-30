@@ -1,6 +1,6 @@
 cask "enclosure-bar" do
-  version "1.0.9"
-  sha256 "0614f03984b966414a0feac901abfc887a39a518e12467de48cae60878158632"
+  version "1.0.10"
+  sha256 "e68fb1e4215a7606efb096a3b5f5da0c6228d2f340102cb040ad28b227893fa6"
 
   url "https://github.com/kezaer/enclosure-bar/releases/download/v#{version}/EnclosureBar-#{version}.zip"
   name "Enclosure Bar"
