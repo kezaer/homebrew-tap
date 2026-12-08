@@ -1,6 +1,6 @@
 cask "pacemark" do
-  version "1.5.8"
-  sha256 "8a3aec0b989f6f1192b2b6c3adc99de32531973f886676bc757a45fcc2e4f9d4"
+  version "1.5.9"
+  sha256 "1116e848f8c876423f85c8cfde56fc2f1781972696cb7c6124cc0cfc616cb52b"
 
   url "https://github.com/kezaer/pacemark/releases/download/v#{version}/Pacemark-#{version}.dmg"
   name "Pacemark"
@@ -12,4 +12,5 @@ cask "pacemark" do
   depends_on macos: :sequoia
 
   app "Pacemark.app"
+  binary "#{appdir}/Pacemark.app/Contents/MacOS/Pacemark", target: "pacemark"
 end
