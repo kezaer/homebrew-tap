@@ -1,6 +1,6 @@
 cask "enclosure-bar" do
-  version "1.3.15"
-  sha256 "78cf1231b11c1ac925eef0d704aa64895667a054c0df1df6f50a31b2e2afc8e8"
+  version "1.3.16"
+  sha256 "70bd92ceff1d7547abef841dccbba3d6a1a2c60737066958ac55c144c8d1a608"
 
   url "https://github.com/kezaer/enclosure-bar/releases/download/v#{version}/EnclosureBar-#{version}.zip"
   name "Enclosure Bar"
@@ -12,6 +12,7 @@ cask "enclosure-bar" do
   depends_on macos: :golden_gate
 
   app "EnclosureBar.app"
+  binary "#{appdir}/EnclosureBar.app/Contents/MacOS/enclosure-bar", target: "enclosurebar"
   binary "#{appdir}/EnclosureBar.app/Contents/MacOS/enclosure-bar"
 
   zap trash: [
