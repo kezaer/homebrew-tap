@@ -1,6 +1,6 @@
 cask "pacemark" do
-  version "1.5.16"
-  sha256 "e2de3c2977b143059839a0a113e0cd7d5c807697b38e85c53bec55bcf6fef090"
+  version "1.5.17"
+  sha256 "a0d2dcd051c957036c0ce481287521a0dc10b0aa3224392504e49dfb84c391dc"
 
   url "https://github.com/kezaer/pacemark/releases/download/v#{version}/Pacemark-#{version}.dmg"
   name "Pacemark"
